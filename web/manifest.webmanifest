@@ -1,0 +1,17 @@
+{
+  "name": "世界杯足球经理 World Cup Football Manager",
+  "short_name": "世界杯经理",
+  "description": "执教1990–2026年十届世界杯四强球队，从半决赛打到决赛。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b111c",
+  "theme_color": "#0b111c",
+  "lang": "zh-CN",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
